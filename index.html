@@ -4,109 +4,198 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Siraj Ullah | Civil Engineer & AI in Construction</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
   <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+    }
+    * { box-sizing: border-box; }
     body {
-      font-family: Arial, Helvetica, sans-serif;
       margin: 0;
-      padding: 0;
-      line-height: 1.6;
-      color: #1f2937;
-      background-color: #f9fafb;
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
     }
     header {
-      background: #0f172a;
-      color: #ffffff;
-      padding: 60px 20px;
-      text-align: center;
+      background: linear-gradient(135deg, #020617, #0f172a);
+      color: white;
+      padding: 90px 20px 70px;
     }
-    header h1 {
-      margin-bottom: 10px;
-      font-size: 36px;
-    }
-    header p {
-      font-size: 18px;
-      max-width: 800px;
+    .container {
+      max-width: 1100px;
       margin: auto;
+    }
+    .hero h1 {
+      font-size: 44px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 18px;
+      max-width: 750px;
+      color: #cbd5f5;
+    }
+    .cta {
+      margin-top: 30px;
+    }
+    .cta a {
+      display: inline-block;
+      margin-right: 15px;
+      padding: 12px 22px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: white;
+    }
+    .btn-outline {
+      border: 1px solid #c7d2fe;
+      color: #c7d2fe;
     }
     section {
-      max-width: 1000px;
-      margin: auto;
-      padding: 50px 20px;
+      padding: 70px 20px;
     }
     h2 {
-      color: #0f172a;
+      font-size: 30px;
       margin-bottom: 20px;
     }
-    ul {
-      padding-left: 20px;
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
     }
     .card {
-      background: #ffffff;
-      padding: 25px;
-      margin-bottom: 30px;
-      border-radius: 8px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      background: var(--card);
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: var(--primary);
+    }
+    .tag {
+      display: inline-block;
+      background: #e0e7ff;
+      color: #3730a3;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      margin-bottom: 10px;
     }
     footer {
-      background: #0f172a;
-      color: #ffffff;
+      background: var(--primary);
+      color: #e5e7eb;
+      padding: 40px 20px;
       text-align: center;
-      padding: 30px 20px;
     }
-    a {
-      color: #2563eb;
-      text-decoration: none;
-    }
+    footer a { color: #93c5fd; text-decoration: none; }
   </style>
 </head>
 <body>
 
 <header>
-  <h1>Siraj Ullah</h1>
-  <p>Civil Engineer | Advanced Construction | AI-Driven Construction Workflows</p>
+  <div class="container hero">
+    <h1>Siraj Ullah</h1>
+    <p>Civil Engineer focused on advanced construction, field technology, and AI-driven engineering workflows.</p>
+    <div class="cta">
+      <a href="#experience" class="btn-primary">View Experience</a>
+      <a href="#ai" class="btn-outline">AI & Construction</a>
+    </div>
+  </div>
 </header>
 
-<section>
-  <div class="card">
+<section id="about">
+  <div class="container">
     <h2>About Me</h2>
-    <p>I am a civil engineer with experience across site execution, structural coordination, inspections, and quality-driven construction delivery. I actively explore how AI can improve field inspections, reporting accuracy, and engineering decision-making on live projects.</p>
+    <p>I am a civil engineer with hands-on experience across industrial construction projects, structural coordination, inspections, and documentation-driven engineering workflows. I work closely with site realities—drawings, inspections, non-conformances, and reporting—where accuracy and traceability matter.</p>
+    <p>Alongside project work, I actively study AI applications in civil and structural engineering, focusing on practical problems such as field data capture, inspection automation, and reducing friction between site and office teams. My goal is to contribute to engineering-led technology products that modernize how construction professionals work.</p>
   </div>
+</section>
 
-  <div class="card">
+<section id="experience">
+  <div class="container">
     <h2>Professional Experience</h2>
-    <ul>
-      <li><strong>Civil / Structural Engineer – Lucid Motors Facility (KAEC)</strong><br />Site execution, structural coordination, inspections, and compliance under an international consultant.</li>
-      <li><strong>Design Coordinator – Structural Consultancy</strong><br />Structural analysis using ETABS & SAP2000 and preparation of design reports.</li>
-      <li><strong>Structural Drafting & Coordination</strong><br />AutoCAD and Revit-based detailing and site-design coordination.</li>
-    </ul>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Industrial Project</span>
+        <h3>Civil / Structural Engineer – Lucid Motors Facility (KAEC)</h3>
+        <p><strong>Consultant:</strong> HILL International</p>
+        <ul>
+          <li>Site execution, inspections, and structural coordination on a large industrial facility.</li>
+          <li>Review of IFC drawings, method statements, ITPs, and technical submittals.</li>
+          <li>Inspection of reinforcement, formwork, concrete works, and embedded items.</li>
+          <li>Documentation support including inspection records and non-conformance resolution.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">Design & Analysis</span>
+        <h3>Design Coordinator – Structural Consultancy</h3>
+        <ul>
+          <li>Structural analysis and design using ETABS and SAP2000.</li>
+          <li>Preparation of load calculations and design reports.</li>
+          <li>Site visits to verify execution against design intent.</li>
+        </ul>
+      </div>
+    </div>
   </div>
+</section>
 
-  <div class="card">
+<section id="ai">
+  <div class="container">
     <h2>AI & Advanced Construction</h2>
-    <ul>
-      <li>AI-assisted field inspections and reporting</li>
-      <li>Voice-to-text documentation for engineers</li>
-      <li>Contextual inspection workflows</li>
-      <li>Improving compliance and traceability</li>
-    </ul>
+    <div class="grid">
+      <div class="card">
+        <h3>Focus Areas</h3>
+        <ul>
+          <li>AI-assisted field inspections and reporting</li>
+          <li>Voice-to-text documentation for engineers</li>
+          <li>Contextual inspection workflows</li>
+          <li>Compliance and traceability automation</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Why This Matters</h3>
+        <p>Construction teams lose valuable engineering insight due to fragmented documentation and manual reporting. AI-driven workflows can reduce reporting time, improve consistency, and allow engineers to focus on decision-making rather than paperwork.</p>
+      </div>
+    </div>
   </div>
+</section>
 
-  <div class="card">
+<section id="skills">
+  <div class="container">
     <h2>Tools & Skills</h2>
-    <p><strong>Engineering & BIM:</strong> ETABS, SAP2000, AutoCAD, Revit, Navisworks, BIM 360</p>
-    <p><strong>Planning:</strong> Primavera P6, MS Project</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Engineering & BIM</h3>
+        <p>ETABS, SAP2000, AutoCAD, Revit, Navisworks, BIM 360</p>
+      </div>
+      <div class="card">
+        <h3>Planning & Workflow</h3>
+        <p>Primavera P6, MS Project, inspection workflows, documentation systems</p>
+      </div>
+    </div>
   </div>
+</section>
 
-  <div class="card">
+<section id="contact">
+  <div class="container">
     <h2>Contact</h2>
     <p>Email: <a href="mailto:sirajullahs029@gmail.com">sirajullahs029@gmail.com</a></p>
-    <p>LinkedIn: <a href="#">Add your LinkedIn URL</a></p>
-    <p>Location: Saudi Arabia (Open to remote / global teams)</p>
+    <p>LinkedIn: <em>Add your LinkedIn profile</em></p>
+    <p>Location: Saudi Arabia (open to remote and global teams)</p>
   </div>
 </section>
 
 <footer>
-  <p>© Siraj Ullah | Civil Engineer & Construction Technology</p>
+  <p>© Siraj Ullah – Civil Engineer | Advanced Construction & AI</p>
 </footer>
 
 </body>
